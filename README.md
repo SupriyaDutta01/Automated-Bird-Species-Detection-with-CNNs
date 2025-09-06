@@ -27,8 +27,6 @@ The dataset contains **200 bird species** with over **11,000 images**, making it
    - Optimizer: **Adam / AdamW**  
    - Mixed Precision Training: **torch.cuda.amp**  
 
-3. **Evaluation**
-   - Metric: **Accuracy (%)** on test set  
 
 ---
 
